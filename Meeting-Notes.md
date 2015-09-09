@@ -5,5 +5,5 @@
     + Smartphone-based Meetup App
     + Fighting game that actually *teaches you how to do special moves!*
     + 2-Dimensional Side-Scroller game
-+ Assigned Reading: Frequently Forgotten Fundamental Facts About Software Engineering
++ Assigned Reading: *Frequently Forgotten Fundamental Facts About Software Engineering*
     + Suggested: Read the Meeting Notes from the K'Tah Wiki
