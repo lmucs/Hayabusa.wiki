@@ -1,0 +1,3 @@
+Ryu Hayabusa, a ninja from one of the last few ninja clans known to exist, is the sole survivor of a deadly massacre led by a mighty yet evil ninja master Heishiro Daison and his horde or deadly assassins. In the bloody bout, Daison slayed Hayabusa's master and stole his prized sword, *Shishi-Oh*.
+
+Vowing to avenge his master and to retrieve his sword, Hayabusa journeys all across the land to slay Daison and his assassin clan, as well as retrieving Shishi-Oh.
