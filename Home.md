@@ -1,4 +1,4 @@
-#Hayabusa (Working Title)
+#Hayabusa
 
 Hayabusa is a 2-dimensional Side-Scrolling video game created by the Goldwatch Gang, for the Fall 2015 CMSI 401: Programming Laboratory class at Loyola Marymount University.  
 
