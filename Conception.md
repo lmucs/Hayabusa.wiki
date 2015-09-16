@@ -1,0 +1,9 @@
+#Brainstorming
+For a number of days, the Goldwatch Gang actually never had a solid, consistent, concrete idea of what they wanted to create. There was a divide between making a smartphone application and a simple video game. Upon deciding a game would be easier to write and create, the issue then came to be what kind of game to create. McRae initially suggested making a sports game, while Ruiz and Menjivar brought up an idea of a *Paper Mario*-like game. Maurice had an initial idea of a fighting game that actually taught you how to do special moves and combos, and Misa was indifferent.
+
+###Initial Consensus
+The idea of a game modeled *Paper Mario* was then accepted across by all team members. The game was going to be a 2-Dimensional Side Scroller. The only thing next to do was decide on a story, plot, and gameplay. McRae, at the time re-watching the television series *Samurai Champloo*, pitched the idea of a game that consisted of a ninja in medieval Japan that collects coins and fights various enemies, and at the end of each level, would have to have a certain amount of coins retained to pass. The more coins, the higher the score the user had. Running out of time, the members decided to think on other ideas until the next class session.
+
+Going in to the next class session, the team still had no clear idea of what game to make, but McRae's idea was chosen by default when a solid idea and plan had to be presented to the professor, Dr. Toal. After that class session, Goldwatch Gang made little progress, if any on the project. They all then decided to hold a meeting on a Monday night to solidify a game idea and all the necessary background work they needed to create it.
+
+###Finalized Idea
