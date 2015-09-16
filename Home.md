@@ -11,4 +11,4 @@ The Goldwatch Gang consists of the following members, by order of last name:
 + Adrian Ruiz
 
 ###Disclaimer
-Hayabusa is still a working title and is not to be affiliated or associated with the Suzuki motorcycle.
+Hayabusa is not to be associated with the Suzuki motorcyle.
