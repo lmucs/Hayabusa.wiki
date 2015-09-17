@@ -33,3 +33,33 @@
     + Maurice looks into unreal engine.
     + In absentia, Adrian will help Jordan with his work.
 + Basic HTML and Canvas is set up.
+
+#September 10, 2015
++ Agile Presentation in class. No code or project work started or completed.
++ Jordan suggests the team meet up Monday night to get an actual game started to get the ball rolling.
+
+#September 14, 2015
++ The team meets up and irons out a solid video game idea.
+    + Review of agreed-upon ideas:
+        + 2-D Side Scroller game
+        + Game to be built with the Unreal Engine
+    + Storyline is st up and created
+    + Mechanics and features get discussed
+        + Jumping, crouching, moving *a must*
+        + Character will have a health bar and a set amount of lives. (Consensus is 3 lives)
+        + Various enemies will be present in each level.
+        + 5 levels
+            + Each level gets longer and harder.
+            + A boss is at the end of each level, with a special weapon that be used in the following level.
+        + Database will be used for keeping track of high scores.
++ Misa and Maurice set up Rally for the team.
++ Adrian works on a background.
++ Jordan works on the jQuery interactivity of the webpage, falls victim to sleep.
++ Anthony was absent, but worked on character designs.
+
+#September 16, 2015
++ Team pushes to try and have one rough level completed
+    + Maurice shoes Misa how to use unreal and they work on a level
+    + Anthony starts on initial sprites for the main character
+    + Jordan fixes up interactivity for the web page, draws out more mechanics for the game.
+    + Adrian is absent but works on the background and some designs for the game.
