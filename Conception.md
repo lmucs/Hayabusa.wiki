@@ -7,3 +7,5 @@ The idea of a game modeled *Paper Mario* was then accepted across by all team me
 Going in to the next class session, the team still had no clear idea of what game to make, but McRae's idea was chosen by default when a solid idea and plan had to be presented to the professor, Dr. Toal. After that class session, Goldwatch Gang made little progress, if any on the project. They all then decided to hold a meeting on a Monday night to solidify a game idea and all the necessary background work they needed to create it.
 
 ###Finalized Idea
+On the night of Monday, September 14, 2015, the Goldwatch Gang met up to get a concrete game thought out so that they may finally get started on actual programming and coding of the game.
+They scratched the idea of collecting coins and having it take place in medieval Japan. Instead, they opted to have the game take place in modern time, and instead of coins, it would be a regular action/adventure side-scrolling game.
