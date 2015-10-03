@@ -63,3 +63,40 @@
     + Anthony starts on initial sprites for the main character
     + Jordan fixes up interactivity for the web page, draws out more mechanics for the game.
     + Adrian is absent but works on the background and some designs for the game.
+
+#September 24, 2015
++ Hayabusa is close to having its first release. Team is unsure of exact date.
++ Team motions to put enemies on the level; power-ups are a possibility.
++ Double jump was achieved.
+
+#September 29, 2015
++ Adrian discusses backgrounds and shows us some work he did on them.
++ Team prepares for "Stand-Up"; it never happens.
++ Team moves ahead on implementing enemies on the level.
+    + Test sprite launched on stage one.
+        + Jordan: _Hayabusa has smooth movement!_
+        + _Jordan and Adrian agree to get Thai Food at 3:30_
++ Toal has a crash networking course.
+    + Maurice decides to code and work on project for a good portion of the course, comes in later.
+
+#October 1, 2015
++ All team members present.
++ Misa and Maurice put in work last night.
+    + Team completes heart reduction function in class, HUD Health is updated as well.
+        + Jordan starts to learn unreal.
++ Toal comes to talk to Goldwatch Gang on progress of the project.
+    + Discusses goals of game with the group. Breaks down goals as User Stories for Rally.
+        + Art
+            + Backgrounds
+            + Characters
+        + Controller
+            + Character Control via input devices
+            + Scoring and Health management
+            + Enemy AI/ Killing enemies
+        + Database
+            + SQLite
+        + Networking
+            + Save high score to database
+            + Read/display high scores
++ Maurice builds collision and health reduction!!! Team advances just a bit more.
++ Team starts to use Rally again.
