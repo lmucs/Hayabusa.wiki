@@ -100,3 +100,7 @@
             + Read/display high scores
 + Maurice builds collision and health reduction!!! Team advances just a bit more.
 + Team starts to use Rally again.
+
+#October 4, 2015
++ Maurice and Jordan meet in the lab in the evening and produce a main menu and a game over screen.
+    + _A Main Menu!!_
