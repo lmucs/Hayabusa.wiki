@@ -112,5 +112,20 @@
 + Pause menu still being worked on, in progress of being moved from click command to button command to keep in continuity with the gameplay.
 
 #October 19, 2015
-+ Adrian, Maurice, and Jordan work in the evening and work on the HTML5 embedding. Game crashes when it is embedded. Team looks for fix into the late night.
++ Adrian, Maurice, and Jordan work in the evening and work on the HTML5 embedding. Game crashes when it is embedded. Team looks for fix into the late night. Double punch for the enemy (and new enemy) is added in the game!
++ Stage gets extended slightly for testing purposes. Stage will still need to be extended considerably.
     + Jordan falls deep asleep because he was very tired.
+
+#October 20, 2015
++ The team gives their first standup to update the class on their progress of the game and where they stand currently.
++ Standup Highlights:
+    + The team has successfully built:
+        + Working Main Menu, Pause Menu still in development.
+        + Working playable character with all basic movement and combat controls.
+        + Working health and shuriken HUD, with Game Over response when all life is loss.
+        + Successful enemy life reduction and death after player attacks enemy.
+        + Boss sprite built, will be released into the game in future release.
+    + The team is working on:
+        + Health and weapon pickups. Weapon pickups will be requiring extra sprites
+        + HTML5 release of the game. The game crashes on webpage; development and research is still in progress of fixing the embedding and loading the contents of game from server.
+        + Original soundtrack is still in progress; tracks still need looping and mastering for the game.
