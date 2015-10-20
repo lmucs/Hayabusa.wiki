@@ -104,3 +104,13 @@
 #October 4, 2015
 + Maurice and Jordan meet in the lab in the evening and produce a main menu and a game over screen.
     + _A Main Menu!!_
+
+#October 8, 2015
++ Team attends machine learning presentation, no actual progress was able to be made.
+
+#October 15, 2015
++ Pause menu still being worked on, in progress of being moved from click command to button command to keep in continuity with the gameplay.
+
+#October 19, 2015
++ Adrian, Maurice, and Jordan work in the evening and work on the HTML5 embedding. Game crashes when it is embedded. Team looks for fix into the late night.
+    + Jordan falls deep asleep because he was very tired.
