@@ -15,11 +15,9 @@ Hayabusa is a 2D side-scroller game, created on Unreal Engine. Hayabusa will be 
 1. Hacking Database
 * User can hack database and make themselves best player in the database
 * User can change their highscores
-
 2. User created cheats
 * User can create cheats such as unlimited weapons
 * User can change life and make unlimited life
-
 3. HTML Embedding
 * Browser compatibility 
 * Unreal bug for game packaging
