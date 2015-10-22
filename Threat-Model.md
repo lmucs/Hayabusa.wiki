@@ -10,7 +10,7 @@ Hayabusa is a 2D side-scroller game, created on Unreal Engine. Hayabusa will be 
 * High score for user
 * High score leaderboard
 
-##Possible Threats:
+###Possible Threats
 
 1. Hacking Database
 * User can hack database and make themselves best player in the database
