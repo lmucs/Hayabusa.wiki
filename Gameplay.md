@@ -5,6 +5,9 @@ The player can move Hayabusa with the _W,A,_ and _D_ keys:
 + W: Jump (_Press this key twice to do a double-jump._)
 + A: Move Left
 + D: Move Right
++ The Space Bar is also used for Hayabusa's special warp ability.
+    + If Hayabusa is facing the enemy, he can warp behind them for the attack.
+    + Likewise, if Hayabusa is not facing the enemy, but he is behind it, he can warp even closer behind them.
 
 ###Combat
 The player can make Hayabusa perform various controls in combat with the _J,K,_ and _L_ keys.
