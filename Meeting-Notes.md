@@ -134,8 +134,8 @@
         + HTML5 release of the game. The game crashes on webpage; development and research is still in progress of fixing the embedding and loading the contents of game from server.
         + Original soundtrack is still in progress; tracks still need looping and mastering for the game.
 
-# Thursday October 22 
-## Threat Model Discussion
+#October 22, 2015
+##Threat Model Discussion
 * Memory space
     * Turn on randomizing memory space in Unreal Engine to prevent users from creating cheats
 * Database
@@ -144,3 +144,36 @@
     * Look into SQL to see how they protect data
 * Source code protection
     * Look into how Unreal packages the source code to make sure that someone cannot take the source code from the webpage and edit it
+
+#November 3, 2015
++ Everyone is present
+    + Team reviews the work that they have done so far.
+    + Team decides to use MySQL with Unreal Engine for Databases
+    + Team works on scoring, testing and implementing visual score on HUD
+        + Test using T button for seeing score.
++ Team encounters packaging error
+    + Porting to HTML not possible anymore in light of packaging error, however standalone export is possible. (Anthony exported on his Mac)
++ Threat Model still needs to be looked in to.
+    + Unreal's Security is the start.
+
+#November 12, 2015
++ Scoring system still needs work.
+    + Output is still "Hello", and score still also displays 0, although code seems to be correct to increment score.
++ All teams members present.
++ Team makes another assessment of the progress.
+    + Team needs to fix score, make more levels and enemy AI.
+    + After the team fixes the score and does the enemy AI, the levels are essentially copy and paste.
+    + Team is home free afterwards.
++ SCORE IS WORKING!!!!
+    + Maurice looked at a piece of code, saw that one line of code was unnecessary and got in the way of the increment ability of the score.
+    + Team adds it to the player attacks.
++ Team re-arranges the HUD, makes it a bit neater and also makes room for the score.
+
+#November 17, 2015
++ All members present
++ Team needs to put the logo on the README.
++ Misa built a tutorial stage the night prior.
++ Branches are not merging from group members individual assignments, fixes are imminent.
++ Database needs to be built and run.
++ Toal reminds us to start working on our presentation.
+    + Immediate work on it is optimal.
