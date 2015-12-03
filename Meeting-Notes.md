@@ -177,3 +177,10 @@
 + Database needs to be built and run.
 + Toal reminds us to start working on our presentation.
     + Immediate work on it is optimal.
+
+#December 3, 2015
++ Jordan, Misa, and Adrian are present.
+    + Anthony is in the hospital, Maurice is just absent.
++ Jordan finally uploads the tracks on to GitHub.
++ More levels are worked on and expanded upon.
++ Syncing and merging issues arise, team is looking to get it fixed.
