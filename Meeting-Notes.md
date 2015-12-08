@@ -184,3 +184,10 @@
 + Jordan **finally** uploads the tracks on to GitHub.
 + More levels are worked on and expanded upon.
 + Syncing and merging issues arise, team is looking to get it fixed.
+
+#December 7, 2015
++Pause Menu is fixed, and Game Over screen is worked on.
++Test levels and music is added on to the stages.
++Walls and moving platforms are built.
++Level Backgrounds and stages are edited and fixed.
++Test Level compile error fixed and deleted.
