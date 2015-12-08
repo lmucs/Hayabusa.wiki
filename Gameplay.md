@@ -20,7 +20,7 @@ The player can make Hayabusa perform various controls in combat with the _J,K,_ 
 ###Game Menu Controls
 + P: Pause
 
-#In-Game
+###In-Game
 + Unlike most games of its kind, Hayabusa doesn't give the player a set amount of lives. Instead, the player has one life, divided into 3 hearts, which are then subdivided into 4 parts, for a total of 12 life fractions. For each hit that Hayabusa sustains, one quarter of a heart is reduced. After all 12 quarters of the hearts are lost, then the game ends for the player.
 
 ###Power-Ups
