@@ -4,7 +4,7 @@ Hayabusa is a 2D side-scroller game, created on Unreal Engine. Hayabusa will be 
 
 
 ###Assests
-1.User Data
+1. User Data
 * Username for gameplay
 2. Scores
 * High score for user
@@ -13,6 +13,7 @@ Hayabusa is a 2D side-scroller game, created on Unreal Engine. Hayabusa will be 
 ###Role(s)
 * **User**: Someone who has visited the Hayabusa webpage and downloaded the packaged game content to their computer.
     * Can only play the game, not modify any contents because of Unreal's packaging type.
+    * Users will only be allowed to play the game and not be able to hack into database per Unreal's security.
 
 ###Possible Threats
 **1. Hacking Database**
@@ -26,8 +27,9 @@ Hayabusa is a 2D side-scroller game, created on Unreal Engine. Hayabusa will be 
 **3. HTML Embedding**
 * Browser compatibility
 * Unreal bug for packaging game
+* Packaging game errors
+* Downloadable executable game may not be compatible depending on PC specs
 
 **4. Unreal Leaderboard/Database**
 * Using Unreal's Leaderboard to store and pull data, essentially moving the security threats to be handled by Unreal Engine.
-
 
