@@ -13,11 +13,21 @@ The player can move Hayabusa with the _W,A,_ and _D_ keys:
 The player can make Hayabusa perform various controls in combat with the _J,K,_ and _L_ keys.
 + J: Punch
 + K: Kick
-+ L: _Shuriken_ Throw
++ L: Shuriken Throw
++ U: Bicycle Kick
++ O: Bomb Throw
 
-###Miscellaneous
-Controls that can't yet be categorized.
+###Game Menu Controls
 + P: Pause
 
 #In-Game
-Unlike most games of its kind, Hayabusa doesn't give the player a set amount of lives. Instead, the player has one life, divided into 3 hearts, which are then subdivided into 4 parts, for a total of 12 life fractions. For each hit that Hayabusa sustains, one quarter of a heart is reduced. After all 12 quarters of the hearts are lost, then the game ends for the player.
++ Unlike most games of its kind, Hayabusa doesn't give the player a set amount of lives. Instead, the player has one life, divided into 3 hearts, which are then subdivided into 4 parts, for a total of 12 life fractions. For each hit that Hayabusa sustains, one quarter of a heart is reduced. After all 12 quarters of the hearts are lost, then the game ends for the player.
+
+###Power-Ups
++ Small Heart: Replenishes 1/4 of a heart.
++ Big Heart: Replenished your entire health.
++ Bomb: Gives the player an extra bomb.
++ Shuriken: Gives the player an extra shuriken.
+
+
+
