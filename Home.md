@@ -11,4 +11,4 @@ The Goldwatch Gang consists of the following members, by order of last name:
 + Adrian Ruiz
 
 ###Disclaimer
-Hayabusa is not to be associated with the Suzuki motorcyle.
+Hayabusa is not to be associated with the Suzuki motorcycle or the game Ninja Gaiden.
